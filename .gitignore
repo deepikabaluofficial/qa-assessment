@@ -32,3 +32,7 @@ venv/
 
 # MyPy
 .mypy_cache/
+
+# Build output and OS files
+target/
+.DS_Store
