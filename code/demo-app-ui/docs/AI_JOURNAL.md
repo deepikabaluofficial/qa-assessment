@@ -30,7 +30,7 @@ challenged, and what I overrode. Most of the value came from checking its claims
 - Cut the suite from 36 to 20 focused tests, dropping low-value and flaky ones.
 - Kept the theme-store failure as a finding rather than changing app code or the test.
 - Chose not to chase the real-time failure or the unit test details beyond the time box.
-- Used a personal laptop; the company laptop was locked down. Chubb's code stays in a private repository.
+- Used a personal laptop;
 
 ## Lessons
 
